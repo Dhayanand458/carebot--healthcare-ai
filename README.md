@@ -55,12 +55,14 @@ The proposed evaluation metrics include:
 
 Detailed architecture and evaluation information is available in `docs/architecture.md`.
 
+
 ## Repository Structure
 
 ```text
 carebot-healthcare-ai/
 │
 ├── README.md
+├── .gitignore
 │
 ├── data/
 │   ├── aiml_healthcare_symptoms.csv
@@ -76,10 +78,22 @@ carebot-healthcare-ai/
 │   ├── __init__.py
 │   ├── preprocess.py
 │   ├── extract_entities.py
-│   └── pipeline.py
+│   ├── pipeline.py
+│   └── train_baseline.py
+│
+├── models/
+│   └── baseline_model.joblib
+│
+├── results/
+│   ├── baseline_metrics.json
+│   ├── baseline_report.md
+│   └── confusion_matrix.csv
 │
 └── tests/
-    └── test_pipeline.py
+    ├── test_pipeline.py
+    └── test_baseline.py
+```
+
 ```
 
 ## Technologies
