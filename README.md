@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-CareBot Healthcare AI is an AI/ML project focused on exploring healthcare-related data processing, machine learning, Natural Language Processing (NLP), and clinical information summarisation.
+CareBot Healthcare AI is an AI/ML project focused on healthcare-related data processing, machine learning, Natural Language Processing (NLP), and clinical information summarisation.
 
 The project aims to develop a structured healthcare AI system using the datasets and requirements provided for the internship.
 
@@ -55,7 +55,6 @@ The proposed evaluation metrics include:
 
 Detailed architecture and evaluation information is available in `docs/architecture.md`.
 
-
 ## Repository Structure
 
 ```text
@@ -94,19 +93,26 @@ carebot-healthcare-ai/
     └── test_baseline.py
 ```
 
-```
-
 ## Technologies
+
+### Used in the current implementation
 
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
+- Joblib
+- Pytest
+- Git and GitHub
+
+### Planned or explored
+
 - spaCy
 - MedSpaCy
+- Natural Language Processing (NLP)
+- Large Language Models (LLMs)
 - Matplotlib
 - Seaborn
-- Git and GitHub
 
 ## Responsible AI
 
@@ -116,26 +122,30 @@ carebot-healthcare-ai/
 - Validate generated information against available input data.
 - Keep human healthcare professionals responsible for clinical decisions.
 
-
 **Project:** CareBot Healthcare AI  
 **Internship:** AI/ML Internship — Cynaris Solutions
+
+---
+
 ## Week 3: Baseline Model and Evaluation
 
-### Data preparation
+### Data Preparation
+
 - Loaded and validated the supplied healthcare symptoms dataset.
 - Used an 80/20 stratified train-test split.
 - Training records: 640.
 - Testing records: 160.
-- Excluded Patient_ID from model features.
+- Excluded `Patient_ID` from model features.
 - Applied one-hot encoding to categorical features.
 
-### Baseline model
+### Baseline Model
+
 - Algorithm: Random Forest Classifier.
 - Number of trees: 100.
 - Random state: 42.
 - Class weighting: balanced.
 
-### Evaluation results
+### Evaluation Results
 
 | Metric | Score |
 |---|---:|
@@ -144,14 +154,23 @@ carebot-healthcare-ai/
 | Macro Recall | 82.50% |
 | Macro F1-score | 82.33% |
 
-### Generated artifacts
-- `models/baseline_model.joblib`
-- `results/baseline_metrics.json`
-- `results/confusion_matrix.csv`
-- `results/baseline_report.md`
+### Generated Artifacts
 
-### Tests
-All 15 automated tests passed.
+- `models/baseline_model.joblib` — Trained baseline model.
+- `results/baseline_metrics.json` — Evaluation metrics.
+- `results/confusion_matrix.csv` — Confusion matrix.
+- `results/baseline_report.md` — Detailed baseline evaluation report.
 
-### Scope and limitations
-This baseline classifies the supplied symptom dataset. The supplied files do not include doctor voice transcripts or clinical-note records, so this experiment does not yet implement or validate the requested clinical-note summarisation pipeline. The model is experimental and must not be used for clinical diagnosis or treatment decisions.
+### Automated Testing
+
+All 15 automated tests passed successfully.
+
+The tests cover dataset validation, baseline model training, saved evaluation metrics, confusion matrix generation, model artifact creation, and baseline report generation.
+
+### Scope and Limitations
+
+The current baseline model classifies the supplied symptom dataset.
+
+The supplied project files do not include doctor voice transcripts or clinical-note records. Therefore, this experiment does not yet implement or validate the requested clinical-note summarisation pipeline.
+
+The baseline model is experimental and must not be used for clinical diagnosis or treatment decisions. Further development requires suitable clinical-note data and appropriate validation.
