@@ -105,3 +105,39 @@ carebot-healthcare-ai/
 
 **Project:** CareBot Healthcare AI  
 **Internship:** AI/ML Internship — Cynaris Solutions
+## Week 3: Baseline Model and Evaluation
+
+### Data preparation
+- Loaded and validated the supplied healthcare symptoms dataset.
+- Used an 80/20 stratified train-test split.
+- Training records: 640.
+- Testing records: 160.
+- Excluded Patient_ID from model features.
+- Applied one-hot encoding to categorical features.
+
+### Baseline model
+- Algorithm: Random Forest Classifier.
+- Number of trees: 100.
+- Random state: 42.
+- Class weighting: balanced.
+
+### Evaluation results
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 82.50% |
+| Macro Precision | 82.85% |
+| Macro Recall | 82.50% |
+| Macro F1-score | 82.33% |
+
+### Generated artifacts
+- `models/baseline_model.joblib`
+- `results/baseline_metrics.json`
+- `results/confusion_matrix.csv`
+- `results/baseline_report.md`
+
+### Tests
+All 15 automated tests passed.
+
+### Scope and limitations
+This baseline classifies the supplied symptom dataset. The supplied files do not include doctor voice transcripts or clinical-note records, so this experiment does not yet implement or validate the requested clinical-note summarisation pipeline. The model is experimental and must not be used for clinical diagnosis or treatment decisions.

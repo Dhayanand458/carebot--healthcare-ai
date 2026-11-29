@@ -1,0 +1,86 @@
+{
+    "dataset_records": 800,
+    "training_records": 640,
+    "testing_records": 160,
+    "number_of_features": 15,
+    "diagnosis_categories": [
+        "Anaemia",
+        "Gastroenteritis",
+        "Healthy",
+        "Hypertension",
+        "Influenza",
+        "Migraine",
+        "Pneumonia",
+        "Type2Diabetes"
+    ],
+    "model": "RandomForestClassifier",
+    "n_estimators": 100,
+    "random_state": 42,
+    "accuracy": 0.825,
+    "precision_macro": 0.8285304213218467,
+    "recall_macro": 0.825,
+    "f1_macro": 0.8233376377271726,
+    "classification_report": {
+        "Anaemia": {
+            "precision": 0.8421052631578947,
+            "recall": 0.8,
+            "f1-score": 0.8205128205128205,
+            "support": 20.0
+        },
+        "Gastroenteritis": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1-score": 0.75,
+            "support": 20.0
+        },
+        "Healthy": {
+            "precision": 0.782608695652174,
+            "recall": 0.9,
+            "f1-score": 0.8372093023255814,
+            "support": 20.0
+        },
+        "Hypertension": {
+            "precision": 0.68,
+            "recall": 0.85,
+            "f1-score": 0.7555555555555555,
+            "support": 20.0
+        },
+        "Influenza": {
+            "precision": 0.8235294117647058,
+            "recall": 0.7,
+            "f1-score": 0.7567567567567568,
+            "support": 20.0
+        },
+        "Migraine": {
+            "precision": 0.75,
+            "recall": 0.6,
+            "f1-score": 0.6666666666666666,
+            "support": 20.0
+        },
+        "Pneumonia": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "Type2Diabetes": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 20.0
+        },
+        "accuracy": 0.825,
+        "macro avg": {
+            "precision": 0.8285304213218467,
+            "recall": 0.825,
+            "f1-score": 0.8233376377271726,
+            "support": 160.0
+        },
+        "weighted avg": {
+            "precision": 0.8285304213218467,
+            "recall": 0.825,
+            "f1-score": 0.8233376377271726,
+            "support": 160.0
+        }
+    }
+}
