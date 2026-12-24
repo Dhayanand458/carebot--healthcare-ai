@@ -1,0 +1,27 @@
+{
+    "dataset": "aiml_labelled_samples.json",
+    "dataset_version": "provided_sample_data",
+    "original_records": 42,
+    "records_after_cleaning": 40,
+    "duplicates_removed": 2,
+    "number_of_intents": 6,
+    "target": "intent",
+    "input_feature": "text",
+    "excluded_field": "confidence",
+    "model": "TF-IDF and Logistic Regression",
+    "tokenizer": "spaCy blank English tokenizer",
+    "evaluation": "3-fold stratified cross-validation",
+    "random_state": 42,
+    "accuracy": 0.7,
+    "macro_precision": 0.7137566137566137,
+    "macro_recall": 0.6984126984126985,
+    "macro_f1": 0.7032412032412032,
+    "class_distribution": {
+        "fever": 7,
+        "malaria": 7,
+        "diabetes": 7,
+        "cold_flu": 7,
+        "hypertension": 6,
+        "general_query": 6
+    }
+}

@@ -1,0 +1,2 @@
+dataset,dataset_version,original_records,records_after_cleaning,duplicates_removed,number_of_intents,target,input_feature,excluded_field,model,tokenizer,evaluation,random_state,accuracy,macro_precision,macro_recall,macro_f1,class_distribution
+aiml_labelled_samples.json,provided_sample_data,42,40,2,6,intent,text,confidence,TF-IDF and Logistic Regression,spaCy blank English tokenizer,3-fold stratified cross-validation,42,0.7,0.7137566137566137,0.6984126984126985,0.7032412032412032,"{'fever': 7, 'malaria': 7, 'diabetes': 7, 'cold_flu': 7, 'hypertension': 6, 'general_query': 6}"
