@@ -1,0 +1,7 @@
+Metric,Result
+Test cases,10
+LLM summaries audited,10
+Original summaries passed,4
+Original summaries failed,6
+Manual audit pass rate,40.0%
+Reviewed summaries generated,10

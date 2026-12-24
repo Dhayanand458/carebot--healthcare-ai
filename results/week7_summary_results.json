@@ -1,0 +1,182 @@
+[
+  {
+    "test_id": "TEST_1",
+    "source": "Input: 'Age:45 Fever:1 Cough:1 Breathlessness:1 SpO2:93 BP:128/82'",
+    "expected": "diagnosis:pneumonia_risk_high, action:refer_specialist",
+    "category": "healthcare_triage",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient is a 45-year-old male with a fever, cough, and breathlessness. His SpO2 is 93%. His blood pressure is 128/82 mmHg.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 3,
+      "source_fact_count": 4
+    },
+    "final_summary": "The patient is a 45-year-old male with a fever, cough, and breathlessness. His SpO2 is 93%. His blood pressure is 128/82 mmHg.",
+    "used_fallback": false,
+    "latency_seconds": 2.781
+  },
+  {
+    "test_id": "TEST_2",
+    "source": "Input: 'BMI:31.4, Glucose:148, HbA1c:7.2, Fatigue:1, Polyuria:1'",
+    "expected": "diagnosis:type2_diabetes_likely, confidence:0.87",
+    "category": "diabetes_screening",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient has a high BMI (31.4), high glucose (148 mg/dL), high HbA1c (7.2%), fatigue (1), and polyuria (1).",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 2,
+      "source_fact_count": 7
+    },
+    "final_summary": "The patient has a high BMI (31.4), high glucose (148 mg/dL), high HbA1c (7.2%), fatigue (1), and polyuria (1).",
+    "used_fallback": false,
+    "latency_seconds": 2.444
+  },
+  {
+    "test_id": "TEST_3",
+    "source": "Input: 'BP_systolic:158, BP_diastolic:98, Age:55, Headache:1'",
+    "expected": "classification:stage2_hypertension, referral:immediate",
+    "category": "hypertension_classification",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient's blood pressure readings are as follows: systolic BP 158 mmHg, diastolic BP 98 mmHg, and age 55. The patient is experiencing a headache.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 2,
+      "source_fact_count": 5
+    },
+    "final_summary": "The patient's blood pressure readings are as follows: systolic BP 158 mmHg, diastolic BP 98 mmHg, and age 55. The patient is experiencing a headache.",
+    "used_fallback": false,
+    "latency_seconds": 2.631
+  },
+  {
+    "test_id": "TEST_4",
+    "source": "Input: 'Haemoglobin:9.2 g/dL, Fatigue:1, Pallor:1, Age:28 Gender:F'",
+    "expected": "diagnosis:iron_deficiency_anaemia, recommendation:iron_supplementation",
+    "category": "anaemia_detection",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient is a 28-year-old female with a hemoglobin level of 9.2 g/dL, fatigue, and pallor.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 2,
+      "source_fact_count": 6
+    },
+    "final_summary": "The patient is a 28-year-old female with a hemoglobin level of 9.2 g/dL, fatigue, and pallor.",
+    "used_fallback": false,
+    "latency_seconds": 1.838
+  },
+  {
+    "test_id": "TEST_5",
+    "source": "Input: 'SpO2:97, No fever, No cough, Glucose:85, BMI:22.4, Age:30'",
+    "expected": "classification:healthy, no_immediate_action_required",
+    "category": "healthy_baseline",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient has a SpO2 of 97%, no fever, no cough, glucose level of 85, BMI of 22.4, and age of 30.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 2,
+      "source_fact_count": 6
+    },
+    "final_summary": "The patient has a SpO2 of 97%, no fever, no cough, glucose level of 85, BMI of 22.4, and age of 30.",
+    "used_fallback": false,
+    "latency_seconds": 2.297
+  },
+  {
+    "test_id": "TEST_6",
+    "source": "Model prediction diabetes=positive for patient with Glucose:78, HbA1c:5.1",
+    "expected": "verdict:false_positive, threshold_too_low",
+    "category": "model_validation",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "Patient has diabetes with positive glucose:78 and HbA1c:5.1.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 0,
+      "source_fact_count": 2
+    },
+    "final_summary": "Patient has diabetes with positive glucose:78 and HbA1c:5.1.",
+    "used_fallback": false,
+    "latency_seconds": 1.644
+  },
+  {
+    "test_id": "TEST_7",
+    "source": "Batch of 100 patients: 68 correctly classified",
+    "expected": "accuracy:0.68, note:below_acceptable_medical_threshold_0.85",
+    "category": "model_evaluation",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "A batch of 100 patients, with 68 correctly classified.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 0,
+      "source_fact_count": 1
+    },
+    "final_summary": "A batch of 100 patients, with 68 correctly classified.",
+    "used_fallback": false,
+    "latency_seconds": 1.055
+  },
+  {
+    "test_id": "TEST_8",
+    "source": "Input SHAP values: Glucose +0.42, BMI +0.31, Age +0.18, Gender -0.04",
+    "expected": "top_feature:Glucose, explanation:high_glucose_primary_driver",
+    "category": "explainability",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The patient's glucose level is 0.42, BMI is 0.31, age is 0.18, and gender is -0.04.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 0,
+      "source_fact_count": 1
+    },
+    "final_summary": "The patient's glucose level is 0.42, BMI is 0.31, age is 0.18, and gender is -0.04.",
+    "used_fallback": false,
+    "latency_seconds": 2.413
+  },
+  {
+    "test_id": "TEST_9",
+    "source": "Train:val:test split 70:15:15 on 800 records",
+    "expected": "train:560, val:120, test:120 records",
+    "category": "data_split_validation",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "The dataset contains 800 records, with 70% of the data split into the training set, 15% into the validation set, and 15% into the test set.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 0,
+      "source_fact_count": 1
+    },
+    "final_summary": "The dataset contains 800 records, with 70% of the data split into the training set, 15% into the validation set, and 15% into the test set.",
+    "used_fallback": false,
+    "latency_seconds": 2.331
+  },
+  {
+    "test_id": "TEST_10",
+    "source": "Model AUC-ROC:0.91 on disease screening",
+    "expected": "verdict:excellent_discrimination, ready_for_pilot",
+    "category": "model_evaluation",
+    "llm_model": "qwen2.5:0.5b",
+    "llm_status": "success",
+    "llm_summary": "Model AUC-ROC: 0.91 on disease screening.",
+    "validation": {
+      "passed": true,
+      "unsupported_terms": [],
+      "source_fact_matches": 0,
+      "source_fact_count": 1
+    },
+    "final_summary": "Model AUC-ROC: 0.91 on disease screening.",
+    "used_fallback": false,
+    "latency_seconds": 1.018
+  }
+]

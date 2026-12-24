@@ -1,0 +1,15 @@
+{
+  "dataset": "aiml_healthcare_test_cases.txt",
+  "dataset_version": "provided_10_test_cases",
+  "model": "qwen2.5:0.5b",
+  "temperature": 0,
+  "seed": 42,
+  "total_cases": 10,
+  "original_llm_summaries_audited": 10,
+  "original_llm_manual_audit_pass": 4,
+  "original_llm_manual_audit_fail": 6,
+  "manual_audit_pass_rate": 0.4,
+  "reviewed_summaries_generated": 10,
+  "evaluation_method": "Manual comparison of generated paragraphs against supplied scenario inputs. This is a small illustrative test set, not clinical validation.",
+  "limitation": "Manual audit labels are reviewer judgements. The reviewed summaries preserve supplied scenario facts and do not validate diagnoses or treatment recommendations."
+}

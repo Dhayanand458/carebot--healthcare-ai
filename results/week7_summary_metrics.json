@@ -1,0 +1,15 @@
+{
+  "dataset": "aiml_healthcare_test_cases.txt",
+  "dataset_version": "provided_10_test_cases",
+  "model": "qwen2.5:0.5b",
+  "temperature": 0,
+  "seed": 42,
+  "total_test_cases": 10,
+  "llm_success_count": 10,
+  "validation_pass_count": 10,
+  "fallback_count": 0,
+  "validation_pass_rate": 1.0,
+  "fallback_rate": 0.0,
+  "average_latency_seconds": 2.045,
+  "evaluation_note": "Validation is a conservative keyword-based screening check, not a clinical factuality guarantee. Expected labels are retained for human comparison and are not generated diagnoses."
+}
