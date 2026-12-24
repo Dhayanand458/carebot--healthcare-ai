@@ -5,22 +5,31 @@
 ### 1. Objective
 Prepare the supplied labelled sample dataset, explore its intent categories, and establish a reproducible NLP baseline using spaCy.
 
-### 2. Data and Privacy
-- Source: `data/aiml_labelled_samples.json`
-- Original records: 42
-- Clean records: 40
-- Duplicate text-intent pairs removed: 2
-- Intent categories: 6
-- No real patient records were intentionally collected or used in this exercise.
-- The supplied sample data is used as provided for this educational baseline.
 
-### 3. Data Preparation
-- Converted text to lowercase.
-- Removed leading/trailing whitespace.
-- Normalised repeated whitespace.
-- Removed duplicate text-intent pairs.
-- Preserved the original dataset.
-- Used spaCy's blank English tokenizer.
+### 2. Dataset Origin and Data Provenance
+
+- Dataset: `aiml_labelled_samples.json`
+- Source: Official CareBot Healthcare AI project data pack supplied through the Cynaris Solutions internship portal.
+- Official source URL: https://cynarissolutions.com/candidate/client-project-pack/aiml-healthcare/aiml_labelled_samples.json
+- The dataset was supplied as labelled sample data for this project. The mentor's AI review also identified it as a synthetic/labelled sample dataset.
+- Original records: 42.
+- Fields: `text`, `intent`, and `confidence`.
+- The records contain short example text phrases and intent labels, rather than full clinical notes.
+- No real patient records were independently collected or added by me.
+- The supplied file does not include a separate provenance certificate or explicit data-generation statement. Therefore, its synthetic origin is documented based on the official project-pack source and mentor review, not an independent forensic verification.
+
+### 3. Data Privacy Checks
+
+- [x] Used the dataset supplied through the official project pack.
+- [x] Inspected the dataset fields and sample records.
+- [x] Confirmed the supplied records are short labelled text examples.
+- [x] Did not add external patient records or personal medical records.
+- [x] Preserved the original dataset.
+- [ ] Obtain explicit written confirmation from the project provider that the supplied examples are entirely synthetic and contain no real patient data.
+- [ ] Check future inputs for personally identifiable information before processing.
+- [ ] Confirm future test notes are synthetic or appropriately de-identified.
+- [ ] Check logs and exported results for personal information.
+
 
 ### 4. Target and Model
 - Input: `text`
